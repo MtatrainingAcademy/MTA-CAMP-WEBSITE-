@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MTA Summer Camp 2026</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0d1b12;
+    color: white;
+}
+
+/* Header */
+header {
+    background: #142d1f;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: #ff8c00;
+    margin: 0;
+}
+
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* Hero Section */
+.hero {
+    background: url('https://images.unsplash.com/photo-1508182311256-e3fbd7b33e66') center/cover no-repeat;
+    padding: 100px 20px;
+}
+
+.hero h2 {
+    font-size: 40px;
+    color: #ff8c00;
+}
+
+/* Buttons */
+.btn {
+    background: #ff8c00;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 5px;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+/* Details */
+.details {
+    background: #13251a;
+}
+
+/* Gallery */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: cen
